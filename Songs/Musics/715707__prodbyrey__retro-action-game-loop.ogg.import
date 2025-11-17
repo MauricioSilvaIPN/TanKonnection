@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/715707__prodbyrey__retro-action-game-loop.ogg-f7c77d6b192acc7c308ab0f610142af5.oggstr"
+
+[deps]
+
+source_file="res://Songs/Musics/715707__prodbyrey__retro-action-game-loop.ogg"
+dest_files=[ "res://.import/715707__prodbyrey__retro-action-game-loop.ogg-f7c77d6b192acc7c308ab0f610142af5.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

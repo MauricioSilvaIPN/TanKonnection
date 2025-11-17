@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/ShootFX.wav-454ca8f977ba43f0b1b6ef6876a3b268.sample"
+
+[deps]
+
+source_file="res://Songs/FXS/ShootFX.wav"
+dest_files=[ "res://.import/ShootFX.wav-454ca8f977ba43f0b1b6ef6876a3b268.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

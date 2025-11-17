@@ -1,0 +1,142 @@
+[gd_scene load_steps=13 format=2]
+
+[ext_resource path="res://Ubuntu/Ubuntu-Regular.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://Scripts/Arenas/UIScpt.gd" type="Script" id=2]
+[ext_resource path="res://Sprites/Retina/tileSand1.png" type="Texture" id=3]
+[ext_resource path="res://Sprites/Retina/tileGrass_transitionE.png" type="Texture" id=4]
+[ext_resource path="res://Sprites/Retina/tileGrass1.png" type="Texture" id=5]
+[ext_resource path="res://Sprites/Retina/tank_blue.png" type="Texture" id=6]
+[ext_resource path="res://Sprites/Retina/tank_red.png" type="Texture" id=7]
+[ext_resource path="res://Songs/FXS/ButtonPressed.wav" type="AudioStream" id=8]
+
+[sub_resource type="TileSet" id=4]
+0/name = "tileGrass1.png 0"
+0/texture = ExtResource( 5 )
+0/tex_offset = Vector2( 0, 0 )
+0/modulate = Color( 1, 1, 1, 1 )
+0/region = Rect2( 0, 0, 128, 128 )
+0/tile_mode = 0
+0/occluder_offset = Vector2( 0, 0 )
+0/navigation_offset = Vector2( 0, 0 )
+0/shape_offset = Vector2( 0, 0 )
+0/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+0/shape_one_way = false
+0/shape_one_way_margin = 0.0
+0/shapes = [  ]
+0/z_index = 0
+1/name = "tileGrass_transitionE.png 1"
+1/texture = ExtResource( 4 )
+1/tex_offset = Vector2( 0, 0 )
+1/modulate = Color( 1, 1, 1, 1 )
+1/region = Rect2( 0, 0, 128, 128 )
+1/tile_mode = 0
+1/occluder_offset = Vector2( 0, 0 )
+1/navigation_offset = Vector2( 0, 0 )
+1/shape_offset = Vector2( 0, 0 )
+1/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+1/shape_one_way = false
+1/shape_one_way_margin = 0.0
+1/shapes = [  ]
+1/z_index = 0
+2/name = "tileSand1.png 2"
+2/texture = ExtResource( 3 )
+2/tex_offset = Vector2( 0, 0 )
+2/modulate = Color( 1, 1, 1, 1 )
+2/region = Rect2( 0, 0, 128, 128 )
+2/tile_mode = 0
+2/occluder_offset = Vector2( 0, 0 )
+2/navigation_offset = Vector2( 0, 0 )
+2/shape_offset = Vector2( 0, 0 )
+2/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+2/shape_one_way = false
+2/shape_one_way_margin = 0.0
+2/shapes = [  ]
+2/z_index = 0
+
+[sub_resource type="DynamicFont" id=1]
+size = 65
+outline_size = 6
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 45
+outline_size = 4
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 45
+outline_size = 4
+outline_color = Color( 0, 0, 0, 1 )
+font_data = ExtResource( 1 )
+
+[node name="UI" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 2 )
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = SubResource( 4 )
+cell_size = Vector2( 128, 128 )
+format = 1
+tile_data = PoolIntArray( 0, 0, 0, 1, 0, 0, 2, 0, 0, 3, 1, 0, 4, 2, 0, 5, 2, 0, 6, 2, 0, 65536, 0, 0, 65537, 0, 0, 65538, 0, 0, 65539, 1, 0, 65540, 2, 0, 65541, 2, 0, 65542, 2, 0, 131072, 0, 0, 131073, 0, 0, 131074, 0, 0, 131075, 1, 0, 131076, 2, 0, 131077, 2, 0, 131078, 2, 0, 196608, 0, 0, 196609, 0, 0, 196610, 0, 0, 196611, 1, 0, 196612, 2, 0, 196613, 2, 0, 196614, 2, 0, 262144, 0, 0, 262145, 0, 0, 262146, 0, 0, 262147, 1, 0, 262148, 2, 0, 262149, 2, 0, 262150, 2, 0 )
+
+[node name="BlueTank" type="Sprite" parent="."]
+position = Vector2( 154, 346 )
+texture = ExtResource( 6 )
+
+[node name="RedTank" type="Sprite" parent="."]
+position = Vector2( 661, 346 )
+texture = ExtResource( 7 )
+
+[node name="Label" type="Label" parent="."]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -271.0
+margin_top = 100.0
+margin_right = 271.0
+margin_bottom = 174.0
+custom_fonts/font = SubResource( 1 )
+text = "TANKONNECTION"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -222.0
+margin_top = -50.0
+margin_right = 222.0
+margin_bottom = 146.0
+
+[node name="PlayBtn" type="Button" parent="VBoxContainer"]
+margin_right = 444.0
+margin_bottom = 57.0
+focus_neighbour_top = NodePath("../CreditsBtn")
+focus_neighbour_bottom = NodePath("../CreditsBtn")
+custom_colors/font_color_focus = Color( 0.905882, 0.298039, 0.235294, 1 )
+custom_colors/font_color_hover = Color( 0.905882, 0.298039, 0.235294, 1 )
+custom_colors/font_color_pressed = Color( 0.760784, 0.247059, 0.192157, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "Play"
+flat = true
+
+[node name="CreditsBtn" type="Button" parent="VBoxContainer"]
+margin_top = 61.0
+margin_right = 444.0
+margin_bottom = 118.0
+focus_neighbour_top = NodePath("../PlayBtn")
+focus_neighbour_bottom = NodePath("../PlayBtn")
+custom_colors/font_color_focus = Color( 0.254902, 0.623529, 0.866667, 1 )
+custom_colors/font_color_hover = Color( 0.254902, 0.623529, 0.866667, 1 )
+custom_colors/font_color_pressed = Color( 0.172549, 0.435294, 0.603922, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "Credits"
+flat = true
+
+[node name="ButtonPressedFX" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource( 8 )
+
+[connection signal="pressed" from="VBoxContainer/PlayBtn" to="." method="_on_PlayBtn_pressed"]
+[connection signal="pressed" from="VBoxContainer/CreditsBtn" to="." method="_on_CreditsBtn_pressed"]
